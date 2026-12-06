@@ -34,7 +34,7 @@ rayon.workspace = true
 [dev-dependencies]
 criterion = "0.8"
 # Seeded randomness for the tests; the library itself stays on glam + rayon.
-openqmc-rs = "0.2.4"
+openqmc-rs = "0.3.0"
 
 [[bench]]
 name = "traversal"

@@ -30,7 +30,7 @@ mmap = ["moho/mmap"]
 
 [dependencies]
 utils = { path = "../utils" }
-openqmc-rs = "0.2.4"
+openqmc-rs = "0.3.0"
 crust-rt = { path = "../crust-rt" }
 rayon.workspace = true
 glam.workspace = true
