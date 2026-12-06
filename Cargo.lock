@@ -1189,9 +1189,9 @@ checksum = "d6790f58c7ff633d8771f42965289203411a5e5c68388703c06e14f24770b41e"
 
 [[package]]
 name = "openqmc-rs"
-version = "0.2.4"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "51d68d6c59b746e652496de5e1e8d1fa50141ccb67e9d734ad7056f4a8e7ea56"
+checksum = "7b6ba54ce23d618a66525414579102ee2b2e3a9ab7e8c88aa03268313dbbf2c8"
 
 [[package]]
 name = "opensubdiv-rs"
@@ -1972,7 +1972,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
